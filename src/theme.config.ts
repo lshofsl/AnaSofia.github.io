@@ -239,7 +239,7 @@ export type ThemeConfig = SiteIdentityConfig & ThemeMechanicsConfig;
 
 export const themeMechanics: ThemeMechanicsConfig = {
   logo: {
-    text: 'ALEX MERCER',
+    text: 'Ana Sofia Salcido',
     ariaLabel: siteConfig.site.title,
     letterSpacing: '0.22em',
     fontSize: 14,
@@ -290,7 +290,7 @@ export const themeMechanics: ThemeMechanicsConfig = {
 
   hero: {
     style: 'classic',
-    eyebrow: 'Alex Mercer • Cloud & Platform Architecture',
+    eyebrow: 'Ana Sofia - Physicist',
     heading: 'Alex Mercer — Systems built to hold up under real production pressure.',
     leadHighlight: 'The Navigator',
     lead: 'is an open-source Astro 7 static architecture and engineering showcase by Alex Mercer, a Principal Cloud & Platform Architect. Built around declarative Terraform automation, optional 17-region AWS S3 MRAP + CloudFront SigV4a delivery, and zero-bloat web performance.',
