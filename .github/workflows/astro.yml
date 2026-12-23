@@ -26,7 +26,7 @@ jobs:
       - name: Install Playwright Chromium for Mermaid diagrams
         run: npx playwright install --with-deps chromium
       - name: Build Astro site
-        run: npx astro build
+        run: npm astro build
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
