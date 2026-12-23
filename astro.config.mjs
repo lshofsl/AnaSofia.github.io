@@ -1,4 +1,4 @@
-// @ts-check
+ex// @ts-check
 import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import tailwindcss from '@tailwindcss/vite';
@@ -335,7 +335,7 @@ function pickNewestIso(candidates) {
 // https://astro.build/config
 export default defineConfig({
   site: 'https://lshofsl.github.io',
-  base: '/AnaSofia.github.io',
+  base: '/',
   cacheDir: './.cache/astro',
   build: {
     // Small per-page styles are inlined; the shared Tailwind bundle ships as one content-hashed,
