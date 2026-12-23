@@ -149,31 +149,31 @@ const pages = defineCollection({
 					badgeStyle: z.enum(['fluent', 'native', 'beginner']).default('fluent'),
 				}),
 			)
-			.optional(),
-		recommendations: z
-			.object({
-				eyebrow: z.string(),
-				heading: z.string(),
-			})
-			.optional(),
-		faq: z
-			.object({
-				eyebrow: z.string(),
-				heading: z.string(),
-				subtitle: z.string(),
-				groups: z.array(
-					z.object({
-						title: z.string(),
-						description: z.string(),
-						items: z.array(
-							z.object({
-								question: z.string(),
-								answerHtml: z.string(),
-							}),
-						),
-					}),
-				),
-			})
+			//.optional(),
+		//recommendations: z
+		//	.object({
+		//		eyebrow: z.string(),
+		//		heading: z.string(),
+		//	})
+		//	.optional(),
+	//	faq: z
+		//	.object({
+		//		eyebrow: z.string(),
+		//		heading: z.string(),
+		//		subtitle: z.string(),
+		//		groups: z.array(
+		//			z.object({
+		//				title: z.string(),
+		//				description: z.string(),
+		//				items: z.array(
+		//					z.object({
+		//						question: z.string(),
+		//						answerHtml: z.string(),
+		//					}),
+		//				),
+		//			}),
+		//		),
+		//	})
 			.optional(),
 		contactSection: z
 			.object({
