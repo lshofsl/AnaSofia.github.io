@@ -91,11 +91,6 @@ export const siteConfig: SiteIdentityConfig = {
       'example.com',
       'Platform Architect',
       'Physics | Physics of Data',
-      'Terraform',
-      'AWS',
-      'CloudFront',
-      'Astro',
-      'Tailwind CSS',
     ],
   },
 
@@ -106,9 +101,9 @@ export const siteConfig: SiteIdentityConfig = {
     aboutImage: 'author.jpg',
     tagline: 'Cloud & Platform Architecture',
     jobTitle: 'Physics of Data',
-    bio: 'Principal Cloud & Platform Architect specializing in multi-region edge infrastructure, declarative Terraform automation, high-throughput distributed systems, and architectural photography.',
-    location: 'San Francisco, CA',
-    email: 'alex@example.com',
+    bio: 'Master degree in physics of data with thesis work on Neural Cellular Automata.',
+    location: 'Hermosillo, Sonora, Mexico',
+    email: 'anasofia.11223@gmail.com',
     knowsAbout: [
       'Complex Systems',
       'Artifitial Life',
@@ -120,12 +115,8 @@ export const siteConfig: SiteIdentityConfig = {
   },
 
   socials: {
-    github: 'https://github.com',
-    gitlab: 'https://gitlab.com',
+    github: 'https://github.com/lshofsl',
     linkedin: 'https://www.linkedin.com',
-    bluesky: 'https://bsky.app',
-    mastodon: 'https://mastodon.social',
-    devto: 'https://dev.to',
     instagram: 'https://www.instagram.com',
   },
 };
