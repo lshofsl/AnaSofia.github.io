@@ -80,17 +80,17 @@ export const siteConfig: SiteIdentityConfig = {
   site: {
     url: 'https://www.example.com',
     domain: 'example.com',
-    title: 'Alex Mercer',
+    title: 'Ana Sofia',
     description:
-      'Alex Mercer — Principal Cloud & Platform Architect. Distributed edge systems, multi-region AWS infrastructure, Terraform automation, and architectural photography.',
+      'Ana Sofia - physics of data.',
     locale: 'en_US',
     language: 'en-us',
     timeZone: 'America/Los_Angeles',
     defaultKeywords: [
-      'Alex Mercer',
+      'Ana Sofia Salcido Gtz',
       'example.com',
       'Platform Architect',
-      'Site Reliability Engineering',
+      'Physics | Physics of Data',
       'Terraform',
       'AWS',
       'CloudFront',
@@ -100,23 +100,22 @@ export const siteConfig: SiteIdentityConfig = {
   },
 
   author: {
-    name: 'Alex Mercer',
-    alternateName: 'Alexander Mercer',
+    name: 'Ana Sofia',
+    alternateName: 'Ana Sofia Salcido Gutierrez',
     avatar: 'author.jpg',
     aboutImage: 'author.jpg',
     tagline: 'Cloud & Platform Architecture',
-    jobTitle: 'Principal Cloud & Platform Architect',
+    jobTitle: 'Physics of Data',
     bio: 'Principal Cloud & Platform Architect specializing in multi-region edge infrastructure, declarative Terraform automation, high-throughput distributed systems, and architectural photography.',
     location: 'San Francisco, CA',
     email: 'alex@example.com',
     knowsAbout: [
-      'Cloud Architecture',
-      'AWS Multi-Region Infrastructure',
-      'Terraform',
-      'Site Reliability Engineering',
+      'Complex Systems',
+      'Artifitial Life',
+      'Distributed systems',
+      'Computational Physics',
       'Linux Systems',
-      'Edge Networking',
-      'Static Web Architecture',
+  
     ],
   },
 
